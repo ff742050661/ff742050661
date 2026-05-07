@@ -1,0 +1,5 @@
+当前会话 ID: 1e9abc58-b9e0-4683-815c-fa516746317a
+原会话 ID: 0979ae3f-a3cb-44dd-9875-2b3f272cb79d
+
+回到原对话用: /resume 0979ae3f-a3cb-44dd-9875-2b3f272cb79d
+回到当前对话用: /resume 1e9abc58-b9e0-4683-815c-fa516746317a
